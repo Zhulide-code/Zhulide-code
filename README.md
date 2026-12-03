@@ -2,8 +2,7 @@
 <div align="center">
 
 <p align="center">
-  <strong>My personal site,</strong><br>
-  <a href="https://zhulide-code.github.io/Zhulide-code/">
+ My personal site, <a href="https://zhulide-code.github.io/Zhulide-code/">
     zhulide-code.github.io
   </a>
 </p>
