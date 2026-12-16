@@ -1,7 +1,8 @@
-<img width="1672" height="506" alt="hello_world_albert_park" src="https://github.com/user-attachments/assets/fe0d7f7b-3a28-4a5e-808e-e89f81cff897" />
+<img width="1584" height="396" alt="banner_paars_boven-2" src="https://github.com/user-attachments/assets/79b047ff-bb13-4536-93fd-80c2b0e51c74" />
+
 
 <p align="center">
-  My personal site,<br>
+  My personal site,
   <a href="https://zhulide-code.github.io/Zhulide-code/">
     zhulide-code.github.io
   </a>
